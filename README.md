@@ -35,16 +35,7 @@ I’m a Computer Science Engineering student at **St Joseph Engineering College,
 | **NrityaYatra** | Bharatanatyam practice and progress management platform, designed to turn disciplined training into measurable artistic growth. | [Explore ↗](https://github.com/Samanvithahande/NrityaYatra) |
 | **FINOVA** | Personal finance tracker project; its repository describes AI-assisted expense categorization and an Android WebView notification bridge. | [Explore ↗](https://github.com/Samanvithahande/FINOVAA) |
 
-### `~/activity`
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Samanvithahande&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F4D58D&text_color=E6EDF3&icon_color=E85D75&rank_icon=github" alt="Live GitHub profile statistics for Samanvithahande" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samanvithahande&layout=compact&hide_border=true&bg_color=0D1117&title_color=F4D58D&text_color=E6EDF3&langs_count=6" alt="Most-used languages in public repositories for Samanvithahande" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Samanvithahande&bg_color=0D1117&color=F4D58D&line=E85D75&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph for Samanvithahande, based on GitHub activity" width="100%" />
-</div>
 
 ### `~/education`
 
